@@ -1,0 +1,38 @@
+/* Cores em papéis (trocáveis por ?tema=), fontes, unidades e curvas. Todo o site lê daqui. */
+:root {
+  /* paleta: papel claro, aço, ardósia, grafite, tinta (quase preto), branco e um acento só, o laranja-sinal */
+  --papel: #e6e8eb;
+  --papel-2: #dcdfe3;
+  --aco: #8e9bb0;
+  --ardosia: #3b4454;
+  --grafite: #23272e;
+  --tinta: #121418;
+  --branco: #f7f8fa;
+  --sinal: #c8202a; /* o vermelho da Less: selo, aviso, foco, número da sacola */
+  --linha: rgb(18 20 24 / 0.12);
+  --linha-clara: rgb(247 248 250 / 0.18);
+  --apagado: rgb(18 20 24 / 0.56);
+
+  --f-titulo: 'Archivo Variable', 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --f-corpo: 'Geist Variable', 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* unidade de cena (hero, cenas presas, rodapé): acompanha a tela, sem passar do quadro de 1440 × 900 */
+  --u: min(100vw / 1440, 100svh / 900);
+  /* unidade das seções comuns: 1 px de verdade a partir de 1280, encolhe abaixo (docs/escala.md) */
+  --su: min(1px, 100vw / 1280);
+  --margem: 40px;
+  --cobre: 60svh; /* quanto a seção seguinte sobe por cima da cena presa anterior */
+
+  --c-out: cubic-bezier(0.22, 1, 0.36, 1); /* easeOutQuint: tudo que entra */
+  --c-io: cubic-bezier(0.65, 0, 0.35, 1); /* easeInOutCubic: troca de estado */
+  --c-in: cubic-bezier(0.32, 0, 0.67, 0); /* easeInCubic: tudo que sai */
+  --t-s: 0.3s;
+  --t-m: 0.65s;
+}
+@media (max-width: 899px) {
+  :root { --su: min(1px, 100vw / 390); --margem: 20px; --u: min(100vw / 390, 100svh / 760); }
+}
+
+/* temas (paleta trocável ao vivo: ?tema=grafite | noite) */
+html[data-tema='grafite'] { --aco: #8f949b; --ardosia: #3d4146; --papel: #e8e8e7; --papel-2: #dededc; }
+html[data-tema='noite'] { --papel: #1b1e23; --papel-2: #15181c; --tinta: #eef0f3; --linha: rgb(238 240 243 / 0.14); --apagado: rgb(238 240 243 / 0.6); }

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# material do template (receitas, prompts, conceito, guias): licença de uso, não se publica num repositório público
+arquivos/
+CLAUDE.md
+AGENTS.md
+produto/

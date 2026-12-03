@@ -1,0 +1,24 @@
+<!-- Coleção: o destaque de uma cor (atalho para ela no hero) e os oito cartões da vitrine (gerados de VITRINE em
+     src/dados/produtos.js para src/sections/vitrine.html). No hover a foto aproxima e sobe o painel de tamanhos;
+     escolher o tamanho adiciona e manda o cartão voando até a sacola (motion/colecao.js). -->
+<section class="secao colecao cobre" id="colecao" aria-labelledby="colecao-titulo">
+  <div class="wrap">
+    <header class="secao__topo">
+      <h2 class="titulo" id="colecao-titulo" data-revela>Peças<br>exclusivas</h2>
+      <a class="pilula" href="#colecao">Ver tudo</a>
+    </header>
+    <ul class="grade" data-grade>
+      <li class="grade__destaque">
+        <article class="destaque">
+          <img class="destaque__img" src="img/destaque-caramelo.webp" alt="Homem de camiseta Oversized DozeN caramelo sentado numa escadaria, com gente passando" width="1200" height="800" loading="lazy" decoding="async">
+          <span class="destaque__marca" aria-hidden="true"></span>
+          <div class="destaque__txt">
+            <h3 class="destaque__nome">Caramelo</h3>
+            <a class="pilula destaque__link" href="produto/oversized/#caramelo" data-troca data-label="Oversized Caramelo">Comprar Caramelo <span class="pilula__preco">R$ [preencher]</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg></span></a>
+          </div>
+        </article>
+      </li>
+      <!-- @secao vitrine -->
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,65 @@
+<!-- Hero: a camiseta DozeN em quatro cores (Oversized preto, off-white e caramelo; Bordada bordô). Camadas de trás
+     para a frente: o fundo da cor ativa, o círculo da cor nova (cresce da ficha na troca), a luz, o logo DozeN grande,
+     a névoa do chão, a modelo de cada cor e a névoa da frente; por cima, a rajada da troca e o grão. A interface fica
+     acima de tudo (motion/hero.js, motion/profundidade.js). -->
+<section class="hero" id="hero" data-hero aria-label="Oversized DozeN">
+  <div class="hero__fixo" data-hero-fixo>
+  <div class="hero__palco" data-palco>
+    <div class="hero__fundo"></div>
+    <div class="hero__tinta" data-tinta></div>
+    <!-- a cena em camadas, de trás para a frente; cada .capa anda com o mouse na proporção de data-prof (px) -->
+    <div class="hero__cena" data-cena aria-hidden="true">
+      <div class="capa" data-prof="8"><div class="hero__luz"></div><div class="hero__serra"></div></div>
+      <div class="capa" data-prof="16"><div class="hero__marca"><img src="img/marca-neve.webp" alt="" width="2052" height="1189" decoding="async"></div></div>
+      <div class="capa capa--larga" data-prof="20"><canvas class="hero__neve" data-neve="fundo"></canvas></div>
+      <div class="capa capa--modelo" data-prof="26">
+        <div class="hero__nevoa hero__nevoa--atras"></div>
+        <div class="hero__modelos">
+          <img class="hero__modelo is-ativa" data-modelo="preto" src="img/hero-preto.webp" alt="" width="1024" height="1536" fetchpriority="high">
+          <img class="hero__modelo" data-modelo="offwhite" src="img/hero-offwhite.webp" alt="" width="1024" height="1536">
+          <img class="hero__modelo" data-modelo="bordo" src="img/hero-bordo.webp" alt="" width="1024" height="1536">
+          <img class="hero__modelo" data-modelo="caramelo" src="img/hero-caramelo.webp" alt="" width="1024" height="1536">
+        </div>
+      </div>
+      <div class="capa capa--larga" data-prof="46"><div class="hero__nevoa hero__nevoa--frente"></div><canvas class="hero__neve hero__neve--frente" data-neve="frente"></canvas></div>
+    </div>
+    <!-- celular: a modelo some num degradê da cor do fundo, que segura os tamanhos e o "Adicionar"; na troca, a camada
+         da cor nova é recortada pelo mesmo círculo do fundo -->
+    <div class="hero__pe" aria-hidden="true"><div class="hero__pe-novo" data-pe-novo></div></div>
+    <canvas class="hero__rajada" data-rajada aria-hidden="true"></canvas>
+    <div class="hero__grao" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__info">
+    <p class="hero__olho" data-tinge data-entra><span data-tipo>Oversized DozeN · camiseta oversized</span><span>DozeN® · 4 cores</span></p>
+    <h1 class="hero__titulo" data-tinge><span class="sr">Oversized DozeN </span><span class="hero__nome" data-nome>Preto</span></h1>
+    <div class="hero__tamanhos" role="radiogroup" aria-label="Tamanho" data-tinge data-entra data-tamanhos>
+      <span class="hero__rotulo" data-dica>Tamanho</span>
+      <button class="tam" type="button" role="radio" aria-checked="false" data-tam="P">P</button>
+      <button class="tam" type="button" role="radio" aria-checked="false" data-tam="M">M</button>
+      <button class="tam" type="button" role="radio" aria-checked="false" data-tam="G">G</button>
+      <button class="tam" type="button" role="radio" aria-checked="false" data-tam="GG">GG</button>
+    </div>
+    <button class="botao hero__add" type="button" data-entra data-adicionar>
+      <span class="botao__txt">Adicionar</span>
+      <span class="botao__preco" data-preco><span>R$ [preencher]</span></span>
+      <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg></span>
+    </button>
+    <p class="hero__nota" data-tinge data-entra>
+      <span class="hero__amostras" aria-hidden="true"><img src="img/mini-offwhite.webp" alt=""><img src="img/mini-bordo.webp" alt=""><img src="img/mini-caramelo.webp" alt=""></span>
+      <strong>DozeN®</strong>
+      <span>Entre tempo, significado e identidade.</span>
+    </p>
+    <a class="hero__detalhes" href="produto/oversized/#preto" data-tinge data-entra data-troca data-label="Oversized DozeN" data-detalhes>Ver detalhes da peça <span aria-hidden="true">→</span></a>
+  </div>
+
+  <ul class="hero__cores" role="radiogroup" aria-label="Cor" data-cores>
+    <li><button class="ficha is-ativa" type="button" role="radio" aria-checked="true" data-cor="preto" data-tinge><img class="ficha__img" src="img/mini-preto.webp" alt="" width="176" height="176"><span class="ficha__txt"><span class="ficha__nome">Preto</span><span class="ficha__preco">R$ [preencher]</span></span></button></li>
+    <li><button class="ficha" type="button" role="radio" aria-checked="false" data-cor="offwhite" data-tinge><img class="ficha__img" src="img/mini-offwhite.webp" alt="" width="176" height="176"><span class="ficha__txt"><span class="ficha__nome">Off-white</span><span class="ficha__preco">R$ [preencher]</span></span></button></li>
+    <li><button class="ficha" type="button" role="radio" aria-checked="false" data-cor="bordo" data-tinge><img class="ficha__img" src="img/mini-bordo.webp" alt="" width="176" height="176"><span class="ficha__txt"><span class="ficha__nome">Bordô</span><span class="ficha__preco">R$ [preencher]</span></span></button></li>
+    <li><button class="ficha" type="button" role="radio" aria-checked="false" data-cor="caramelo" data-tinge><img class="ficha__img" src="img/mini-caramelo.webp" alt="" width="176" height="176"><span class="ficha__txt"><span class="ficha__nome">Caramelo</span><span class="ficha__preco">R$ [preencher]</span></span></button></li>
+  </ul>
+
+  <p class="hero__linha" data-tinge data-entra data-linha>Algodão premium · caimento estruturado<br>Gola firme que não laceia · costura reforçada</p>
+  </div>
+</section>

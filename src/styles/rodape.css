@@ -1,0 +1,29 @@
+/* Rodapé: papel claro, colunas em cima, o nome gigante com as pessoas e a faixa de cordilheira. */
+.rodape { position: relative; background: var(--papel); color: var(--tinta); overflow: hidden; }
+.rodape__topo { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 0.8fr) minmax(0, 1fr); gap: 32px; padding-top: calc(120 * var(--su)); }
+.rodape__news { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.titulo--rodape { font-size: calc(48 * var(--su)); }
+.rodape__texto { max-width: 40ch; font-size: 14px; color: var(--apagado); }
+.rodape__col h3 { margin-bottom: 14px; font-family: var(--f-titulo); font-stretch: 125%; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.rodape__col li + li { margin-top: 8px; }
+.rodape__col a, .rodape__pe a { position: relative; font-size: 14px; color: rgb(18 20 24 / 0.72); transition: color 0.3s; }
+.rodape__col a::after, .rodape__pe a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.45s var(--c-out); }
+@media (hover: hover) { :where(html:not(.rolando)) :is(.rodape__col, .rodape__pe) a:hover { color: var(--tinta); } :where(html:not(.rolando)) :is(.rodape__col, .rodape__pe) a:hover::after { transform: scaleX(1); transform-origin: left; } }
+.rodape__contato { display: flex; flex-direction: column; align-items: flex-end; gap: 16px; text-align: right; font-size: 13px; line-height: 1.55; color: var(--apagado); }
+.redes { display: flex; gap: 8px; }
+.rede { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--tinta); color: var(--branco); transition: background 0.3s, translate 0.3s var(--c-out); }
+.rede svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) { :where(html:not(.rolando)) .rede:hover { background: var(--sinal); translate: 0 -2px; } }
+.rede:active { scale: 0.92; }
+.rodape__nome { position: relative; margin-top: calc(var(--u) * 250); height: calc(var(--u) * 295); }
+.rodape__palavra { position: absolute; left: 50%; bottom: 0; translate: -50% 0; display: flex; font-family: var(--f-titulo); font-weight: 900; font-stretch: 75%; font-size: calc(var(--u) * 399); line-height: 0.74; letter-spacing: -0.02em; color: var(--aco); white-space: nowrap; }
+.rodape__palavra span { display: block; }
+.pessoa { position: absolute; height: auto; filter: drop-shadow(0 14px 18px rgb(18 20 24 / 0.18)); opacity: 0; }
+.pessoa.is-on { opacity: 1; }
+/* as pessoas em cima das letras (D, Z e N de DOZEN), medidas a partir do meio do nome (o nome é centrado e cresce em --u) */
+.pessoa--sentada { width: calc(var(--u) * 112); left: calc(50% - var(--u) * 520); bottom: calc(100% - var(--u) * 118); }
+.pessoa--pulo { width: calc(var(--u) * 132); left: calc(50% - var(--u) * 56); bottom: calc(100% + var(--u) * 26); }
+.pessoa--agachada { width: calc(var(--u) * 100); left: calc(50% + var(--u) * 404); bottom: calc(100% - var(--u) * 4); }
+.rodape__pe { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 18px 0 22px; font-size: 12.5px; color: var(--apagado); }
+.rodape__pe nav { display: flex; gap: 18px; }
+.rodape__pe a { font-size: 12.5px; }

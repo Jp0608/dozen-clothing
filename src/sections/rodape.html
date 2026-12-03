@@ -1,0 +1,41 @@
+<!-- Rodapé: aviso de lançamento, links e contato; o nome gigante sobe letra a letra quando o rodapé chega, com três
+     pessoas recortadas em cima das letras (motion/rodape.js). -->
+<footer class="rodape cobre" id="ajuda">
+  <div class="wrap rodape__topo">
+    <div class="rodape__news">
+      <h2 class="titulo titulo--rodape" data-revela>Saiba antes<br>de todo mundo.</h2>
+      <p class="rodape__texto">Um e-mail quando o próximo drop sair. [preencher: ligar a um serviço de e-mail]</p>
+      <form class="lista lista--clara" data-lista novalidate>
+        <label class="sr" for="lista-rodape">Seu e-mail</label>
+        <input class="lista__campo" id="lista-rodape" name="email" type="email" placeholder="Seu e-mail" autocomplete="email" required>
+        <button class="botao botao--escuro lista__botao" type="submit"><span class="botao__txt">Assinar</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg></span></button>
+        <p class="lista__msg" data-msg aria-live="polite"></p>
+      </form>
+    </div>
+    <nav class="rodape__col" aria-label="Loja">
+      <h3>Loja</h3>
+      <ul><li><a href="#colecao">Tudo</a></li><li><a href="produto/oversized/">Oversized</a></li><li><a href="produto/bordada/">Bordada</a></li><li><a href="produto/less/">Less</a></li><li><a href="#lookbook">Lookbook</a></li></ul>
+    </nav>
+    <nav class="rodape__col" aria-label="Ajuda">
+      <h3>Ajuda</h3>
+      <ul><li><a href="#ajuda">Dúvidas</a></li><li><a href="#ajuda">Trocas e devoluções</a></li><li><a href="#ajuda">Fale com a gente</a></li></ul>
+    </nav>
+    <div class="rodape__contato">
+      <p>Endereço: [preencher]<br>Atendimento: [preencher]<br>E-mail e WhatsApp: [preencher]</p>
+      <div class="redes">
+          <a class="rede" href="https://www.instagram.com/dozen.clothing/" target="_blank" rel="noopener" aria-label="Instagram @dozen.clothing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.9" cy="7.1" r="0.6" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="rodape__nome" data-nome-gigante>
+    <p class="rodape__palavra" aria-hidden="true"><span>D</span><span>O</span><span>Z</span><span>E</span><span>N</span></p>
+    <img class="pessoa pessoa--sentada" src="img/pessoa-sentada.webp" alt="" loading="lazy" decoding="async">
+    <img class="pessoa pessoa--pulo" src="img/pessoa-pulo.webp" alt="" loading="lazy" decoding="async">
+    <img class="pessoa pessoa--agachada" src="img/pessoa-preto.webp" alt="" loading="lazy" decoding="async">
+  </div>
+  <div class="wrap rodape__pe">
+    <p>© 2026 DozeN®. Todos os direitos reservados.</p>
+    <nav aria-label="Políticas"><a href="#ajuda">Termos</a><a href="#ajuda">Trocas</a><a href="#ajuda">Privacidade</a></nav>
+    <p>Entre tempo, significado e identidade.</p>
+  </div>
+</footer>

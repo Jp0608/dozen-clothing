@@ -1,0 +1,9 @@
+/* Folha da página de checkout (ligada no <head> do checkout.html). */
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/geist/wght.css';
+@import './tokens.css';
+@import './base.css';
+@import './topo.css';
+@import './comum.css';
+@import './passagem.css';
+@import './checkout.css';
