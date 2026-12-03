@@ -101,6 +101,6 @@ function rodas(raiz) {
       casas[k].fita.style.transform = `translate3d(0, ${(-pos).toFixed(4)}em, 0)`;
       casas[k].el.classList.toggle('is-apagado', v < base && k > 0);
     }
-    casas.ponto.classList.toggle('is-apagado', v < 1000);
+    casas.ponto?.classList.toggle('is-apagado', v < 1000);
   };
 }
